@@ -1,0 +1,12 @@
+INFO:__main__:Started
+INFO:__main__:Doing something
+INFO:__main__:Finished
+INFO:__main__:Started
+INFO:__main__:Doing something
+INFO:__main__:Finished
+INFO:__main__:Started
+WARNING:__main__:Doing something
+ERROR:__main__:Finished
+INFO:__main__:My app is started
+WARNING:__main__:function is called
+ERROR:__main__:Bye!
